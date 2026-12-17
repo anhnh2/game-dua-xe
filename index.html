@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b30">
+  <title>Đua xe đường phố</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="game.js" defer></script>
+</head>
+<body>
+  <main class="game">
+    <header class="heading">
+      <div>
+        <p class="eyebrow">SẴN SÀNG LÊN ĐƯỜNG?</p>
+        <h1>Đua xe đường phố</h1>
+      </div>
+      <div class="score" aria-label="Điểm">
+        <span>ĐIỂM</span>
+        <strong id="score">0</strong>
+      </div>
+    </header>
+
+    <div class="track">
+      <canvas id="game" width="420" height="680" aria-label="Đường đua ba làn"></canvas>
+      <div class="overlay" id="overlay">
+        <div class="panel">
+          <p class="eyebrow" id="overlay-label">CHINH PHỤC ĐƯỜNG ĐUA</p>
+          <h2 id="overlay-title">Sẵn sàng chưa?</h2>
+          <p id="overlay-message">Luồn lách qua dòng xe và đi xa nhất có thể!</p>
+          <button class="start-button" id="start" type="button">Bắt đầu</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="controls" aria-label="Điều khiển xe">
+      <button id="left" type="button" aria-label="Sang trái">←</button>
+      <p>Dùng <strong>← →</strong> hoặc <strong>A D</strong> để chuyển làn</p>
+      <button id="right" type="button" aria-label="Sang phải">→</button>
+    </div>
+  </main>
+</body>
+</html>
